@@ -1,0 +1,859 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1010</width>
+    <height>764</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">font-family: Noto Sans SC;
+                background-color: #fffff
+            </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout_3">
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="styleSheet">
+       <string notr="true">QTabWidget {
+                                background-color: #C73659;
+                                color: #F4EBDB;
+                                }
+
+                                QTabBar::tab {
+                                color: #EEEEEE;
+                                background-color: #C73659;
+                                padding: 10px;
+                                }
+
+                                QTabBar::tab:selected {
+                                background-color: #A91D3A;
+                                }
+
+                                QTabBar::tab:pressed {
+                                background-color: #A91D3A;
+                                }
+                            </string>
+      </property>
+      <property name="currentIndex">
+       <number>1</number>
+      </property>
+      <widget class="QWidget" name="Areas">
+       <attribute name="title">
+        <string>Участки</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout_2">
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <widget class="QWidget" name="widget_rent" native="true">
+            <property name="styleSheet">
+             <string notr="true">background-color: #EEEEEE;
+                                                        border: 1px solid rgba(255,255,255,40);
+                                                        border-radius: 7px;
+                                                    </string>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_41" stretch="1,5,0">
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_25" stretch="0">
+               <item>
+                <layout class="QVBoxLayout" name="verticalLayout_23">
+                 <property name="spacing">
+                  <number>0</number>
+                 </property>
+                 <item>
+                  <widget class="QLabel" name="label_11">
+                   <property name="styleSheet">
+                    <string notr="true">color: #A91D3A;
+                                                                                    font-weight: bold;
+                                                                                    font-size: 20pt;
+                                                                                    background-color: none;
+                                                                                    border: none;
+                                                                                </string>
+                   </property>
+                   <property name="text">
+                    <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Noto Sans SC'; font-size:20pt; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Сведения об участках&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="verticalLayout_21">
+               <item>
+                <widget class="QFrame" name="frame_7">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #C73659;
+                                                                            color: #F4EBDB;border-radius: 7px;
+                                                                        </string>
+                 </property>
+                 <property name="frameShape">
+                  <enum>QFrame::Shape::StyledPanel</enum>
+                 </property>
+                 <property name="frameShadow">
+                  <enum>QFrame::Shadow::Raised</enum>
+                 </property>
+                 <layout class="QHBoxLayout" name="horizontalLayout_36" stretch="0">
+                  <item>
+                   <widget class="QTableView" name="AreasBd">
+                    <property name="styleSheet">
+                     <string notr="true">            QTableView {
+                background-color: #f0f0f0;
+                gridline-color: #c0c0c0;
+                font-size: 14px;
+                color: black; /* Черный цвет текста */
+            }
+            QTableView::item {
+                padding: 5px;
+                color: black; /* Черный цвет текста в ячейках */
+            }
+            QTableView::item:selected {
+                background-color: #a0a0a0;
+                color: white; /* Белый цвет текста при выделении */
+            }
+            QHeaderView::section {
+                background-color: #d0d0d0;
+                padding: 5px;
+                border: 1px solid #c0c0c0;
+                font-size: 16px;
+                font-weight: bold;
+                color: black; /* Черный цвет текста в заголовках */
+            }
+            QTableView QTableCornerButton::section {
+                background-color: #d0d0d0;
+                border: 1px solid #c0c0c0;
+            }</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_6">
+               <item>
+                <widget class="QPushButton" name="RegAreas">
+                 <property name="styleSheet">
+                  <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+                 </property>
+                 <property name="text">
+                  <string>Регистрация</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="RedAreas">
+                 <property name="styleSheet">
+                  <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+                 </property>
+                 <property name="text">
+                  <string>Редактирование</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="DelAreas">
+                 <property name="styleSheet">
+                  <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+                 </property>
+                 <property name="text">
+                  <string>Удаление</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="Doctors">
+       <attribute name="title">
+        <string>Врачи </string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout">
+        <item>
+         <widget class="QFrame" name="frame_6">
+          <property name="styleSheet">
+           <string notr="true">background-color: #EEEEEE;
+                                                border: 1px solid rgba(255,255,255,40);
+                                                border-radius: 7px;
+                                            </string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Shadow::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_10" stretch="1,0,5,0">
+           <item>
+            <widget class="QLabel" name="label_59">
+             <property name="styleSheet">
+              <string notr="true">color: #A91D3A;
+                                                                                    font-weight: bold;
+                                                                                    font-size: 20pt;
+                                                                                    background-color: none;
+                                                                                    border: none;
+                                                                                </string>
+             </property>
+             <property name="text">
+              <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Информацию о врачах&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_7"/>
+           </item>
+           <item>
+            <widget class="QFrame" name="frame_10">
+             <property name="styleSheet">
+              <string notr="true">background-color: #C73659;
+                                                                            color: #F4EBDB;border-radius: 7px;
+                                                                        </string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::Shape::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Shadow::Raised</enum>
+             </property>
+             <layout class="QHBoxLayout" name="horizontalLayout_68" stretch="0">
+              <item>
+               <widget class="QTableView" name="DoctorsBd">
+                <property name="styleSheet">
+                 <string notr="true">            QTableView {
+                background-color: #f0f0f0;
+                gridline-color: #c0c0c0;
+                font-size: 14px;
+                color: black; /* Черный цвет текста */
+            }
+            QTableView::item {
+                padding: 5px;
+                color: black; /* Черный цвет текста в ячейках */
+            }
+            QTableView::item:selected {
+                background-color: #a0a0a0;
+                color: white; /* Белый цвет текста при выделении */
+            }
+            QHeaderView::section {
+                background-color: #d0d0d0;
+                padding: 5px;
+                border: 1px solid #c0c0c0;
+                font-size: 16px;
+                font-weight: bold;
+                color: black; /* Черный цвет текста в заголовках */
+            }
+            QTableView QTableCornerButton::section {
+                background-color: #d0d0d0;
+                border: 1px solid #c0c0c0;
+            }</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_5">
+             <item>
+              <widget class="QPushButton" name="RegDoctors">
+               <property name="styleSheet">
+                <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+               </property>
+               <property name="text">
+                <string>Регистрация</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="RedDoctors">
+               <property name="styleSheet">
+                <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+               </property>
+               <property name="text">
+                <string>Редактирование</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="DocPatients">
+               <property name="styleSheet">
+                <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+               </property>
+               <property name="text">
+                <string>Пациенты</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="DeletDoctor">
+               <property name="styleSheet">
+                <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+               </property>
+               <property name="text">
+                <string>Увольнение</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="DoctorSchedules">
+       <attribute name="title">
+        <string>Расписание врачей</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout_4">
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_2">
+          <item>
+           <widget class="QFrame" name="frame">
+            <property name="styleSheet">
+             <string notr="true">background-color: #EEEEEE;
+                                                        border: 1px solid rgba(255,255,255,40);
+                                                        border-radius: 7px;
+                                                    </string>
+            </property>
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <property name="frameShadow">
+             <enum>QFrame::Shadow::Raised</enum>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_3" stretch="1,0,5,0">
+             <item>
+              <widget class="QLabel" name="label">
+               <property name="toolTip">
+                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Расписании работы участковых врачей&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+               </property>
+               <property name="whatsThis">
+                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Расписании работы участковых врачей&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #A91D3A;
+                                                                                    font-weight: bold;
+                                                                                    font-size: 20pt;
+                                                                                    background-color: none;
+                                                                                    border: none;
+                                                                                </string>
+               </property>
+               <property name="text">
+                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Расписании работы участковых врачей&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_11"/>
+             </item>
+             <item>
+              <widget class="QFrame" name="frame_2">
+               <property name="styleSheet">
+                <string notr="true">background-color: #C73659;
+                                                                            color: #F4EBDB;border-radius: 7px;
+                                                                        </string>
+               </property>
+               <property name="frameShape">
+                <enum>QFrame::Shape::StyledPanel</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Shadow::Raised</enum>
+               </property>
+               <layout class="QVBoxLayout" name="verticalLayout_4">
+                <item>
+                 <widget class="QTableView" name="DoctorSchedulesBd">
+                  <property name="styleSheet">
+                   <string notr="true">            QTableView {
+                background-color: #f0f0f0;
+                gridline-color: #c0c0c0;
+                font-size: 14px;
+                color: black; /* Черный цвет текста */
+            }
+            QTableView::item {
+                padding: 5px;
+                color: black; /* Черный цвет текста в ячейках */
+            }
+            QTableView::item:selected {
+                background-color: #a0a0a0;
+                color: white; /* Белый цвет текста при выделении */
+            }
+            QHeaderView::section {
+                background-color: #d0d0d0;
+                padding: 5px;
+                border: 1px solid #c0c0c0;
+                font-size: 16px;
+                font-weight: bold;
+                color: black; /* Черный цвет текста в заголовках */
+            }
+            QTableView QTableCornerButton::section {
+                background-color: #d0d0d0;
+                border: 1px solid #c0c0c0;
+            }</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </widget>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_8">
+               <item>
+                <widget class="QPushButton" name="RegDoctorSchedules">
+                 <property name="styleSheet">
+                  <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+                 </property>
+                 <property name="text">
+                  <string>Регистрация</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="RedDoctorSchedules">
+                 <property name="styleSheet">
+                  <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+                 </property>
+                 <property name="text">
+                  <string>Редактирование</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="DelDoctorSchedules">
+                 <property name="styleSheet">
+                  <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+                 </property>
+                 <property name="text">
+                  <string>Удаление</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="Patients">
+       <attribute name="title">
+        <string>Пациенты</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_5">
+        <item>
+         <widget class="QFrame" name="frame_3">
+          <property name="styleSheet">
+           <string notr="true">background-color: #EEEEEE;
+                                                        border: 1px solid rgba(255,255,255,40);
+                                                        border-radius: 7px;
+                                                    </string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Shadow::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_6" stretch="1,0,5,0">
+           <item>
+            <widget class="QLabel" name="label_2">
+             <property name="styleSheet">
+              <string notr="true">color: #A91D3A;
+                                                                                    font-weight: bold;
+                                                                                    font-size: 20pt;
+                                                                                    background-color: none;
+                                                                                    border: none;
+                                                                                </string>
+             </property>
+             <property name="text">
+              <string>Пациенты</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_12"/>
+           </item>
+           <item>
+            <widget class="QFrame" name="frame_4">
+             <property name="styleSheet">
+              <string notr="true">background-color: #C73659;
+                                                                            color: #F4EBDB;border-radius: 7px;
+                                                                        </string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::Shape::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Shadow::Raised</enum>
+             </property>
+             <layout class="QGridLayout" name="gridLayout_2">
+              <item row="0" column="0">
+               <widget class="QTableView" name="PatientsBd">
+                <property name="styleSheet">
+                 <string notr="true">            QTableView {
+                background-color: #f0f0f0;
+                gridline-color: #c0c0c0;
+                font-size: 14px;
+                color: black; /* Черный цвет текста */
+            }
+            QTableView::item {
+                padding: 5px;
+                color: black; /* Черный цвет текста в ячейках */
+            }
+            QTableView::item:selected {
+                background-color: #a0a0a0;
+                color: white; /* Белый цвет текста при выделении */
+            }
+            QHeaderView::section {
+                background-color: #d0d0d0;
+                padding: 5px;
+                border: 1px solid #c0c0c0;
+                font-size: 16px;
+                font-weight: bold;
+                color: black; /* Черный цвет текста в заголовках */
+            }
+            QTableView QTableCornerButton::section {
+                background-color: #d0d0d0;
+                border: 1px solid #c0c0c0;
+            }</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_9">
+             <item>
+              <widget class="QPushButton" name="RegPatients">
+               <property name="styleSheet">
+                <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+               </property>
+               <property name="text">
+                <string>Регистрация</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="RedPatients">
+               <property name="styleSheet">
+                <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+               </property>
+               <property name="text">
+                <string>Редактирование</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="KarPatients">
+               <property name="styleSheet">
+                <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+               </property>
+               <property name="text">
+                <string>Карточка пациента</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="DelPatients">
+               <property name="styleSheet">
+                <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+               </property>
+               <property name="text">
+                <string>Удаление</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

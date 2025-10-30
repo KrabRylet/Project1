@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RedMerWindow5</class>
+ <widget class="QMainWindow" name="RedMerWindow5">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>520</width>
+    <height>745</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>520</width>
+    <height>745</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>520</width>
+    <height>745</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">font-family: Noto Sans SC;
+                background-color: #151515
+            </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QFrame" name="frame">
+      <property name="styleSheet">
+       <string notr="true">background-color: #EEEEEE;
+                                                        border: 1px solid rgba(255,255,255,40);
+                                                        border-radius: 7px;
+                                                    </string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <item>
+        <layout class="QVBoxLayout" name="verticalLayout" stretch="0,10,3">
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayout" stretch="0">
+           <item>
+            <widget class="QLabel" name="label_4">
+             <property name="styleSheet">
+              <string notr="true">color: #A91D3A;
+                                                                                    font-weight: bold;
+                                                                                    font-size: 20pt;
+                                                                                    background-color: none;
+                                                                                    border: none;
+                                                                                </string>
+             </property>
+             <property name="text">
+              <string>Участок</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <layout class="QVBoxLayout" name="verticalLayout_4" stretch="2,1">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_5" stretch="0,0">
+             <item>
+              <widget class="QLineEdit" name="area5R">
+               <property name="styleSheet">
+                <string notr="true">background-color: #C73659;
+                                                                            color: #F4EBDB;border-radius: 7px;
+font-size: 30pt;\ncolor: white;\npadding-left: 10px;
+                                                                        </string>
+               </property>
+               <property name="placeholderText">
+                <string>Название участка</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="nurse_count5R">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">background-color: #C73659;
+                                                                            color: #F4EBDB;border-radius: 7px;
+font-size: 30pt;\ncolor: white;\npadding-left: 10px;
+                                                                        </string>
+               </property>
+               <property name="text">
+                <string/>
+               </property>
+               <property name="placeholderText">
+                <string>Кол-во медсестёр</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="verticalSpacer">
+             <property name="orientation">
+              <enum>Qt::Orientation::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>300</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </item>
+         <item>
+          <widget class="QPushButton" name="SaveVisits5R">
+           <property name="styleSheet">
+            <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#C73659;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #A91D3A;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#C73659;
+                                                                                                }
+                                                                                            </string>
+           </property>
+           <property name="text">
+            <string>Сохранить</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
